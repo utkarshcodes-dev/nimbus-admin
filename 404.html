@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Nimbus Admin</title>
+<script>
+  // Send deep links (e.g. /nimbus-admin/orders) back to the SPA entry, which restores the path.
+  sessionStorage.setItem('nb:redirect', location.pathname + location.search + location.hash);
+  location.replace('/nimbus-admin/');
+</script></head><body></body></html>
